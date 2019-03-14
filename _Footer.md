@@ -1,0 +1,1 @@
+![](https://www.guideline.com/blog/content/images/2018/01/GDL_logoHIRES.png)
